@@ -1,0 +1,187 @@
+{
+  "company": "TechNova Solutions",
+  "payrollMonth": "2025-01",
+  "currency": "INR",
+  "employees": [
+    {
+      "employeeId": "EMP001",
+      "name": "Arjun Kumar",
+      "designation": "Software Engineer",
+      "department": "Engineering",
+      "employmentType": "Full-Time",
+      "salary": {
+        "basic": 50000,
+        "hra": 20000,
+        "specialAllowance": 10000,
+        "gross": 80000,
+        "deductions": {
+          "pf": 6000,
+          "tax": 8000
+        },
+        "netPay": 66000
+      }
+    },
+    {
+      "employeeId": "EMP002",
+      "name": "Priya Sharma",
+      "designation": "Senior Software Engineer",
+      "department": "Engineering",
+      "employmentType": "Full-Time",
+      "salary": {
+        "basic": 70000,
+        "hra": 30000,
+        "specialAllowance": 15000,
+        "gross": 115000,
+        "deductions": {
+          "pf": 8400,
+          "tax": 15000
+        },
+        "netPay": 91600
+      }
+    },
+    {
+      "employeeId": "EMP003",
+      "name": "Rohit Verma",
+      "designation": "Backend Developer",
+      "department": "Engineering",
+      "employmentType": "Full-Time",
+      "salary": {
+        "basic": 55000,
+        "hra": 22000,
+        "specialAllowance": 8000,
+        "gross": 85000,
+        "deductions": {
+          "pf": 6600,
+          "tax": 9000
+        },
+        "netPay": 69400
+      }
+    },
+    {
+      "employeeId": "EMP004",
+      "name": "Sneha Iyer",
+      "designation": "Frontend Developer",
+      "department": "Engineering",
+      "employmentType": "Full-Time",
+      "salary": {
+        "basic": 52000,
+        "hra": 21000,
+        "specialAllowance": 9000,
+        "gross": 82000,
+        "deductions": {
+          "pf": 6240,
+          "tax": 8500
+        },
+        "netPay": 67260
+      }
+    },
+    {
+      "employeeId": "EMP005",
+      "name": "Karthik R",
+      "designation": "DevOps Engineer",
+      "department": "Infrastructure",
+      "employmentType": "Full-Time",
+      "salary": {
+        "basic": 65000,
+        "hra": 26000,
+        "specialAllowance": 12000,
+        "gross": 103000,
+        "deductions": {
+          "pf": 7800,
+          "tax": 13000
+        },
+        "netPay": 82200
+      }
+    },
+    {
+      "employeeId": "EMP006",
+      "name": "Ananya Singh",
+      "designation": "QA Engineer",
+      "department": "Quality Assurance",
+      "employmentType": "Full-Time",
+      "salary": {
+        "basic": 48000,
+        "hra": 18000,
+        "specialAllowance": 7000,
+        "gross": 73000,
+        "deductions": {
+          "pf": 5760,
+          "tax": 7500
+        },
+        "netPay": 59740
+      }
+    },
+    {
+      "employeeId": "EMP007",
+      "name": "Vikram Patel",
+      "designation": "Automation Engineer",
+      "department": "Quality Assurance",
+      "employmentType": "Full-Time",
+      "salary": {
+        "basic": 60000,
+        "hra": 24000,
+        "specialAllowance": 10000,
+        "gross": 94000,
+        "deductions": {
+          "pf": 7200,
+          "tax": 11000
+        },
+        "netPay": 75800
+      }
+    },
+    {
+      "employeeId": "EMP008",
+      "name": "Meera Nair",
+      "designation": "Data Analyst",
+      "department": "Data Science",
+      "employmentType": "Full-Time",
+      "salary": {
+        "basic": 62000,
+        "hra": 25000,
+        "specialAllowance": 13000,
+        "gross": 100000,
+        "deductions": {
+          "pf": 7440,
+          "tax": 12000
+        },
+        "netPay": 80560
+      }
+    },
+    {
+      "employeeId": "EMP009",
+      "name": "Suresh Babu",
+      "designation": "Database Administrator",
+      "department": "IT Support",
+      "employmentType": "Full-Time",
+      "salary": {
+        "basic": 58000,
+        "hra": 23000,
+        "specialAllowance": 9000,
+        "gross": 90000,
+        "deductions": {
+          "pf": 6960,
+          "tax": 10000
+        },
+        "netPay": 73040
+      }
+    },
+    {
+      "employeeId": "EMP010",
+      "name": "Neha Gupta",
+      "designation": "Technical Lead",
+      "department": "Engineering",
+      "employmentType": "Full-Time",
+      "salary": {
+        "basic": 90000,
+        "hra": 40000,
+        "specialAllowance": 20000,
+        "gross": 150000,
+        "deductions": {
+          "pf": 10800,
+          "tax": 25000
+        },
+        "netPay": 114200
+      }
+    }
+  ]
+}
